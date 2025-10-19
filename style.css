@@ -44,16 +44,16 @@ body {
 }
 
 ul {
-    margin:0;
+    margin: 0;
     padding: 0px;
 }
 
 li, h3 {
-    list-style:none;
+    list-style: none;
 }
 
 input, button {
-    outline:none;
+    outline: none;
 }
 
 button {
@@ -176,14 +176,14 @@ button:hover {
 /* Edit Task */
 
 .to-do-item .task-input {
-    display:none;
+    display: none;
 }
 
 .to-do-item.editMode .task-input {
-    display:inline-block;
-    width:224px;
+    display: inline-block;
+    width: 224px;
 }
 
 .to-do-item.editMode .task-label {
-    display:none;
+    display: none;
 }
