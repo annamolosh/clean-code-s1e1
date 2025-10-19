@@ -36,7 +36,7 @@ body {
 .task {
     width: 56%;
     display: inline-block;
-    flex-grow: 1
+    flex-grow: 1;
 }
 
 .task-row-wrapper {
@@ -151,7 +151,7 @@ button:hover {
 }
 
 .task-input {
-    width: 226px
+    width: 226px;
 }
 
 .button-delete .remove-icon {
@@ -169,19 +169,19 @@ button:hover {
 
 #completed-tasks .task-label {
     color: #888;
-    text-decoration: line-through
+    text-decoration: line-through;
 }
 
 
 /* Edit Task */
 
 .to-do-item .task-input {
-    display:none
+    display:none;
 }
 
 .to-do-item.editMode .task-input {
     display:inline-block;
-    width:224px
+    width:224px;
 }
 
 .to-do-item.editMode .task-label {
