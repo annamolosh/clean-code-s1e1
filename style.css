@@ -67,7 +67,7 @@ button {
 }
 
 button:hover {
-    color: #3a3A3a;
+    color: #3A3A3A;
 }
 
 
@@ -89,7 +89,7 @@ input[type="text"] {
     line-height: 18px;
     height: 21px;
     padding: 0 9px;
-    border: 1px solid #dDd;
+    border: 1px solid #DDD;
     background: #FFF;
     border-radius: 6px;
     font-family: Lato, sans-serif;
@@ -118,7 +118,7 @@ input#new-task {
 li {
     overflow: hidden;
     padding: 20px 0;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid #EEE;
 
     display: flex;
     justify-content: space-between;
