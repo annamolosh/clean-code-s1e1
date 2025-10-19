@@ -48,11 +48,13 @@ ul {
     padding: 0px;
 }
 
-li, h3 {
+li, 
+h3 {
     list-style: none;
 }
 
-input, button {
+input, 
+button {
     outline: none;
 }
 
@@ -83,7 +85,8 @@ button:hover {
     text-transform: uppercase;
 } */
 
-.heading-h3, .label-new-task {
+.heading-h3,
+.label-new-task {
     color: #333;
     font-weight: 700;
     font-size: 15px;
